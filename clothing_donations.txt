@@ -2,4 +2,6 @@ Charity Clothing Donations
 ------------------------------------------------------------------------------
 Item             Brand              Size     Condition        Quality       
 ------------------------------------------------------------------------------
-skirt            old                S        Worn             Fair          
+Jeans            Pacsan             S        Gently Used      Standard      
+dress            unbranded          M        Worn             Fair          
+Jacket           Old Navy           XL       New with Tags    Premium       
